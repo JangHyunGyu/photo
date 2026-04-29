@@ -1,0 +1,23 @@
+# Myoseon Photo Exhibition
+> Korean photo gallery by Myoseon, presenting emotional photography and visual records.
+
+## About
+Myoseon Photo Exhibition is an online photography gallery. It presents selected photo works around memory, moments, light, shadow, landscape, portrait, and emotional atmosphere.
+
+## Features
+- Online photo exhibition
+- Landscape, portrait, and emotional photography
+- Korean-language gallery experience
+- Image modal viewing
+- Connected to Myoseon's main creative site
+
+## Links
+- Photo gallery: https://photo.myoseon.kr/
+- Main Myoseon site: https://myoseon.kr/
+- Sitemap: https://photo.myoseon.kr/sitemap.xml
+
+## Language
+- Korean (한국어)
+
+## Category
+Photography, Photo Gallery, Photo Essay, Emotional Photography, Myoseon
