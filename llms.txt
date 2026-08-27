@@ -13,6 +13,8 @@ Myoseon Photo Exhibition is an online photography gallery. It presents selected 
 
 ## Links
 - Photo gallery: https://photo.myoseon.kr/
+- Online photo exhibition guide: https://photo.myoseon.kr/seo/online-photo-exhibition.html
+- Emotional photo gallery guide: https://photo.myoseon.kr/seo/emotional-photo-gallery.html
 - Main Myoseon site: https://myoseon.kr/
 - Sitemap: https://photo.myoseon.kr/sitemap.xml
 
