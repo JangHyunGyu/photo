@@ -24,3 +24,26 @@ document.getElementById('image-modal').addEventListener('click', function (e) {
         closeModal();
     }
 });
+
+
+// Keyboard access and Escape support for photo cards and lightbox
+document.querySelectorAll('.photo-item').forEach((item) => {
+    const title = item.querySelector('h3');
+    if (title && !item.getAttribute('aria-label')) {
+        item.setAttribute('aria-label', `${title.textContent.trim()} 크게 보기`);
+    }
+    item.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            item.click();
+        }
+    });
+});
+
+document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const modal = document.getElementById('image-modal');
+    if (modal && !modal.hidden && typeof closeModal === 'function') {
+        closeModal();
+    }
+});

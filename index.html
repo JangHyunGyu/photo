@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Gowun+Batang:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
 
@@ -55,16 +55,23 @@
     <div class="sunlight-overlay"></div>
 
     <header class="gallery-header">
-        <nav class="top-nav">
-            <a href="https://myoseon.kr" class="home-link">Home</a>
+        <nav class="top-nav site-bar" aria-label="전역 탐색">
+            <a href="https://myoseon.kr" class="site-brand">MYOSEON</a>
+            <div class="site-nav-links">
+                <a href="https://myoseon.kr" class="home-link">Home</a>
+                <a href="https://book.myoseon.kr" class="home-link">Book</a>
+                <a href="https://art.myoseon.kr" class="home-link">Art</a>
+            </div>
         </nav>
-        <h1 class="gallery-title">Myoseon's Photo</h1>
-        <p class="gallery-subtitle">순간의 기록, 영원한 기억</p>
+        <div class="gallery-hero">
+            <h1 class="gallery-title">Myoseon's Photo</h1>
+            <p class="gallery-subtitle">순간의 기록, 영원한 기억</p>
+        </div>
     </header>
 
     <main class="gallery-container">
         <div class="photo-grid">
-            <div class="photo-item" onclick="openModal('assets/images/photo1.png', '빛과 그림자', 'Monochrome, 2024')">
+            <div class="photo-item" role="button" tabindex="0" onclick="openModal('assets/images/photo1.png', '빛과 그림자', 'Monochrome, 2024')">
                 <img src="assets/images/photo1.png" alt="Photo 1">
                 <div class="photo-overlay">
                     <div class="photo-info">
@@ -73,7 +80,7 @@
                     </div>
                 </div>
             </div>
-            <div class="photo-item" onclick="openModal('assets/images/photo2.png', '안개 낀 숲', 'Landscape, 2024')">
+            <div class="photo-item" role="button" tabindex="0" onclick="openModal('assets/images/photo2.png', '안개 낀 숲', 'Landscape, 2024')">
                 <img src="assets/images/photo2.png" alt="Photo 2">
                 <div class="photo-overlay">
                     <div class="photo-info">
@@ -82,7 +89,7 @@
                     </div>
                 </div>
             </div>
-            <div class="photo-item" onclick="openModal('assets/images/photo3.png', '시선', 'Portrait, 2024')">
+            <div class="photo-item" role="button" tabindex="0" onclick="openModal('assets/images/photo3.png', '시선', 'Portrait, 2024')">
                 <img src="assets/images/photo3.png" alt="Photo 3">
                 <div class="photo-overlay">
                     <div class="photo-info">
@@ -96,7 +103,7 @@
 
     <div id="image-modal" class="modal" hidden>
         <div class="modal-content">
-            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <button type="button" class="close-btn" onclick="closeModal()" aria-label="사진 상세 닫기">&times;</button>
             <img id="modal-image" src="" alt="">
             <div class="modal-info">
                 <h2 id="modal-title"></h2>
