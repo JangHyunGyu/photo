@@ -5,6 +5,7 @@ function openModal(imageSrc, title, desc) {
     const modalDesc = document.getElementById('modal-desc');
 
     modalImg.src = imageSrc;
+    modalImg.alt = title;
     modalTitle.textContent = title;
     modalDesc.textContent = desc;
 
