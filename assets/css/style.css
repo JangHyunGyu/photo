@@ -198,6 +198,12 @@ body {
     transition: opacity 0.28s ease;
 }
 
+/* 닫힌 창의 초점·낭독 제외, 사라지는 효과가 끝난 뒤 숨김 */
+.modal[hidden] {
+    visibility: hidden;
+    transition: opacity 0.28s ease, visibility 0s linear 0.28s;
+}
+
 .modal:not([hidden]) {
     opacity: 1;
     pointer-events: auto;
@@ -316,5 +322,12 @@ body {
         flex-direction: column;
         align-items: flex-start;
         gap: 0.15rem;
+    }
+}
+
+/* 낮은 가로 화면에서 사진 아래 제목·설명 공간 확보 */
+@media (max-height: 500px) {
+    .modal-content img {
+        max-height: calc(86vh - 7.75rem);
     }
 }
